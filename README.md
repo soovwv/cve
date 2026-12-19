@@ -1,7 +1,7 @@
 # cve
 
 Write-ups and advisories  
-Still digging.⛏️⛏️⛏️🌟🌟🌟
+Still digging.⛏️⛏️⛏️ 💎✨🌟
 
 ## Advisories
 
@@ -15,7 +15,7 @@ Still digging.⛏️⛏️⛏️🌟🌟🌟
 | [CVE-2026-127214](https://www.cve.org/CVERecord?id=CVE-2026-127214) | 6.3 | Flowise | Custom Function SSRF protection skipped by loading axios/node-fetch through a file path inside the package | [write-up](research/flowise-ssrf-bypass-via-subpath-import.md) |
 | [CVE-2026-155807](https://www.cve.org/CVERecord?id=CVE-2026-155807) | 5.1 | qcadoo MES | Reflected XSS on the login and password change pages ([advisory](https://www.vulncheck.com/advisories/qcadoo-mes-before-3.2.3-reflected-xss-via-login-and-password-change-pages)) |  |
 
-CVSS v4.0 base scores as published by the assigning CNA or the vendor advisory.  
+(CVSS v4.0 base scores as published by the assigning CNA or the vendor advisory.)  
 <br>
 
 | Identifier | Product | Issue |
@@ -25,3 +25,4 @@ CVSS v4.0 base scores as published by the assigning CNA or the vendor advisory.
 | [GHSA-473g-cvf6-mfxj](https://github.com/intlify/vue-i18n/security/advisories/GHSA-473g-cvf6-mfxj) | vue-i18n | DOM XSS via `javascript:` URLs in SVG links |
 
 
+🌱🌿🍀🌱🌿🌼🌱🌿🍀🌱🌿🌸🌱🌿🍀🌱🌿🌼🌱🌿🍀🌱🌿
