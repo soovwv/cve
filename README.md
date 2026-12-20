@@ -1,7 +1,7 @@
 # cve
 
-Write-ups and advisories  
-Still digging.⛏️⛏️⛏️ 💎✨🌟
+Selected vulnerabilities I’ve reported, with links to public advisories and write-ups.  
+⛏️⛏️⛏️ 💎✨🌟
 
 ## Advisories
 
